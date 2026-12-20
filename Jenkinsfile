@@ -17,6 +17,8 @@ pipeline {
                 bat 'if not exist build mkdir build'
 
                 bat 'javac -d build src/main/java/Calculator.java'
+
+                bat 'javac -cp build -d build src/test/java/CalculatorTest.java'
             }
         }
 
@@ -24,7 +26,7 @@ pipeline {
             steps {
                 echo 'Running automated tests'
 
-               // bat 'java -cp build CalculatorTest'
+                bat 'java -cp build CalculatorTest'
             }
         }
 
