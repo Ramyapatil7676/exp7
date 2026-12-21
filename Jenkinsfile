@@ -1,6 +1,5 @@
 pipeline {
     agent any
-
     stages {
 
         stage('Checkout') {
@@ -9,7 +8,6 @@ pipeline {
                 echo 'Source code downloaded from GitHub'
             }
         }
-
         stage('Build') {
             steps {
                 echo 'Compiling Java application'
